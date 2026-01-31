@@ -1,17 +1,15 @@
-const OWNER_CONTACT_URL = "https://nolostra.github.io/nolostra";
-
 /** @type {import('next').NextConfig} */
+const isProd = process.env.NODE_ENV === "production";
+const basePath = isProd ? "/multi-tenant-business" : "";
+const assetPrefix = isProd ? "/multi-tenant-business/" : "";
+
 const nextConfig = {
+  output: "export",
   reactStrictMode: true,
-  async redirects() {
-    return [
-      { source: "/:business/get-quote", destination: OWNER_CONTACT_URL, permanent: false },
-      { source: "/:business/contact", destination: OWNER_CONTACT_URL, permanent: false },
-      { source: "/:business/book-now", destination: OWNER_CONTACT_URL, permanent: false },
-      { source: "/:business/appointments", destination: OWNER_CONTACT_URL, permanent: false },
-    ];
-  },
+  basePath,
+  assetPrefix,
   images: {
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",

@@ -6,6 +6,9 @@
 
 export const OWNER_CONTACT_URL = "https://nolostra.github.io/nolostra";
 
+/** Slugs that redirect to OWNER_CONTACT_URL (used for static export; no server redirects on GitHub Pages) */
+export const REDIRECT_ONLY_SLUGS = ["get-quote", "contact", "book-now", "appointments"] as const;
+
 export type BusinessSlug =
   | "trucking"
   | "construction"

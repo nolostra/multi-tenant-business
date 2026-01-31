@@ -29,6 +29,14 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) to see the business index. Click a business to view its site.
 
+## GitHub Pages
+
+The site is set up for **static export** and deploys to GitHub Pages via Actions.
+
+1. **Enable Pages**: In the repo on GitHub, go to **Settings → Pages**. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+2. **Deploy**: Push to `main`; the workflow builds the static site and deploys to the `github-pages` environment. The site will be at **https://&lt;user&gt;.github.io/multi-tenant-business/**.
+3. **Local build**: Run `npm run build`; output is in the `out` folder. Links and assets use base path `/multi-tenant-business` for production.
+
 ## How It Works
 
 1. **Route** → `/[business]` or `/[business]/[page]` (e.g. `/trucking/services`).
