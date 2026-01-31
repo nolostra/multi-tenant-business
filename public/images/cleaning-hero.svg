@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="clean-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#065f46"/>
+      <stop offset="100%" style="stop-color:#047857"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#clean-bg)"/>
+  <rect x="250" y="120" width="700" height="400" rx="16" fill="#fff" opacity="0.15"/>
+  <circle cx="600" cy="320" r="120" fill="#10b981" opacity="0.4"/>
+  <path d="M540 280 L600 220 L660 280 L640 320 L560 320 Z" fill="#fff" opacity="0.8"/>
+  <text x="600" y="480" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="48" font-weight="bold">Clean Spaces, Clear Minds</text>
+  <text x="600" y="530" text-anchor="middle" fill="#6ee7b7" font-family="system-ui,sans-serif" font-size="22">Sparkle Clean Co</text>
+</svg>

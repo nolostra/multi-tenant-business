@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CSS variables for dynamic theming per business type.
+   Set in layout/page and consumed by components. */
+:root {
+  --color-primary: #1e3a5f;
+  --color-secondary: #3b82f6;
+  --color-primary-foreground: #ffffff;
+  --color-secondary-foreground: #ffffff;
+}
+
+@layer base {
+  body {
+    @apply antialiased text-gray-900 bg-gray-50;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-lg px-6 py-3 font-medium text-white transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2;
+    background-color: var(--color-primary);
+  }
+  .btn-primary:hover {
+    filter: brightness(1.1);
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-lg px-6 py-3 font-medium text-white transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2;
+    background-color: var(--color-secondary);
+  }
+  .btn-secondary:hover {
+    filter: brightness(1.1);
+  }
+}

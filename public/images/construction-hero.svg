@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="con-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#78350f"/>
+      <stop offset="100%" style="stop-color:#92400e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#con-bg)"/>
+  <rect x="150" y="150" width="300" height="350" fill="#f59e0b" opacity="0.4"/>
+  <rect x="750" y="100" width="350" height="400" fill="#fbbf24" opacity="0.3"/>
+  <polygon points="600,200 800,200 700,80" fill="#fcd34d" opacity="0.6"/>
+  <rect x="400" y="350" width="400" height="150" fill="#fff" opacity="0.2" rx="8"/>
+  <text x="600" y="300" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="52" font-weight="bold">BUILD IT RIGHT</text>
+  <text x="600" y="360" text-anchor="middle" fill="#fde68a" font-family="system-ui,sans-serif" font-size="26">Solid Ground Construction</text>
+</svg>
